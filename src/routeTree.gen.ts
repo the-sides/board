@@ -10,103 +10,33 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as DemoWebcamRouteImport } from './routes/demo/webcam'
-import { Route as DemoTotpRouteImport } from './routes/demo/totp'
-import { Route as DemoTimeSlidersRouteImport } from './routes/demo/time-sliders'
-import { Route as DemoTanstackQueryRouteImport } from './routes/demo/tanstack-query'
-import { Route as DemoPomodoroRouteImport } from './routes/demo/pomodoro'
-import { Route as DemoOsGennedRouteImport } from './routes/demo/os-genned'
-import { Route as DemoOsRouteImport } from './routes/demo/os'
-import { Route as DemoNotebookRouteImport } from './routes/demo/notebook'
-import { Route as DemoGriflanRouteImport } from './routes/demo/griflan'
-import { Route as DemoGradientRouteImport } from './routes/demo/gradient'
-import { Route as DemoGiveawayRouteImport } from './routes/demo/giveaway'
-import { Route as DemoEyesRouteImport } from './routes/demo/eyes'
-import { Route as DemoCubesRouteImport } from './routes/demo/cubes'
-import { Route as DemoConvexRouteImport } from './routes/demo/convex'
 import { Route as DemoClipboardRouteImport } from './routes/demo/clipboard'
-import { Route as DemoStartServerFuncsRouteImport } from './routes/demo/start.server-funcs'
-import { Route as DemoStartApiRequestRouteImport } from './routes/demo/start.api-request'
-import { Route as DemoApiTqTodosRouteImport } from './routes/demo/api.tq-todos'
+import { Route as DemoConvexRouteImport } from './routes/demo/convex'
+import { Route as DemoCubesRouteImport } from './routes/demo/cubes'
+import { Route as DemoEyesRouteImport } from './routes/demo/eyes'
+import { Route as DemoGiveawayRouteImport } from './routes/demo/giveaway'
+import { Route as DemoGradientRouteImport } from './routes/demo/gradient'
+import { Route as DemoGriflanRouteImport } from './routes/demo/griflan'
+import { Route as DemoNotebookRouteImport } from './routes/demo/notebook'
+import { Route as DemoOsRouteImport } from './routes/demo/os'
+import { Route as DemoOsGennedRouteImport } from './routes/demo/os-genned'
+import { Route as DemoPomodoroRouteImport } from './routes/demo/pomodoro'
+import { Route as DemoTanstackQueryRouteImport } from './routes/demo/tanstack-query'
+import { Route as DemoTimeSlidersRouteImport } from './routes/demo/time-sliders'
+import { Route as DemoTotpRouteImport } from './routes/demo/totp'
+import { Route as DemoWebcamRouteImport } from './routes/demo/webcam'
 import { Route as DemoApiNamesRouteImport } from './routes/demo/api.names'
+import { Route as DemoApiTqTodosRouteImport } from './routes/demo/api.tq-todos'
+import { Route as DemoStartApiRequestRouteImport } from './routes/demo/start.api-request'
+import { Route as DemoStartServerFuncsRouteImport } from './routes/demo/start.server-funcs'
 import { Route as DemoStartSsrIndexRouteImport } from './routes/demo/start.ssr.index'
-import { Route as DemoStartSsrSpaModeRouteImport } from './routes/demo/start.ssr.spa-mode'
-import { Route as DemoStartSsrFullSsrRouteImport } from './routes/demo/start.ssr.full-ssr'
 import { Route as DemoStartSsrDataOnlyRouteImport } from './routes/demo/start.ssr.data-only'
+import { Route as DemoStartSsrFullSsrRouteImport } from './routes/demo/start.ssr.full-ssr'
+import { Route as DemoStartSsrSpaModeRouteImport } from './routes/demo/start.ssr.spa-mode'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DemoWebcamRoute = DemoWebcamRouteImport.update({
-  id: '/demo/webcam',
-  path: '/demo/webcam',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DemoTotpRoute = DemoTotpRouteImport.update({
-  id: '/demo/totp',
-  path: '/demo/totp',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DemoTimeSlidersRoute = DemoTimeSlidersRouteImport.update({
-  id: '/demo/time-sliders',
-  path: '/demo/time-sliders',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DemoTanstackQueryRoute = DemoTanstackQueryRouteImport.update({
-  id: '/demo/tanstack-query',
-  path: '/demo/tanstack-query',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DemoPomodoroRoute = DemoPomodoroRouteImport.update({
-  id: '/demo/pomodoro',
-  path: '/demo/pomodoro',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DemoOsGennedRoute = DemoOsGennedRouteImport.update({
-  id: '/demo/os-genned',
-  path: '/demo/os-genned',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DemoOsRoute = DemoOsRouteImport.update({
-  id: '/demo/os',
-  path: '/demo/os',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DemoNotebookRoute = DemoNotebookRouteImport.update({
-  id: '/demo/notebook',
-  path: '/demo/notebook',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DemoGriflanRoute = DemoGriflanRouteImport.update({
-  id: '/demo/griflan',
-  path: '/demo/griflan',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DemoGradientRoute = DemoGradientRouteImport.update({
-  id: '/demo/gradient',
-  path: '/demo/gradient',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DemoGiveawayRoute = DemoGiveawayRouteImport.update({
-  id: '/demo/giveaway',
-  path: '/demo/giveaway',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DemoEyesRoute = DemoEyesRouteImport.update({
-  id: '/demo/eyes',
-  path: '/demo/eyes',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DemoCubesRoute = DemoCubesRouteImport.update({
-  id: '/demo/cubes',
-  path: '/demo/cubes',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DemoConvexRoute = DemoConvexRouteImport.update({
-  id: '/demo/convex',
-  path: '/demo/convex',
   getParentRoute: () => rootRouteImport,
 } as any)
 const DemoClipboardRoute = DemoClipboardRouteImport.update({
@@ -114,19 +44,74 @@ const DemoClipboardRoute = DemoClipboardRouteImport.update({
   path: '/demo/clipboard',
   getParentRoute: () => rootRouteImport,
 } as any)
-const DemoStartServerFuncsRoute = DemoStartServerFuncsRouteImport.update({
-  id: '/demo/start/server-funcs',
-  path: '/demo/start/server-funcs',
+const DemoConvexRoute = DemoConvexRouteImport.update({
+  id: '/demo/convex',
+  path: '/demo/convex',
   getParentRoute: () => rootRouteImport,
 } as any)
-const DemoStartApiRequestRoute = DemoStartApiRequestRouteImport.update({
-  id: '/demo/start/api-request',
-  path: '/demo/start/api-request',
+const DemoCubesRoute = DemoCubesRouteImport.update({
+  id: '/demo/cubes',
+  path: '/demo/cubes',
   getParentRoute: () => rootRouteImport,
 } as any)
-const DemoApiTqTodosRoute = DemoApiTqTodosRouteImport.update({
-  id: '/demo/api/tq-todos',
-  path: '/demo/api/tq-todos',
+const DemoEyesRoute = DemoEyesRouteImport.update({
+  id: '/demo/eyes',
+  path: '/demo/eyes',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DemoGiveawayRoute = DemoGiveawayRouteImport.update({
+  id: '/demo/giveaway',
+  path: '/demo/giveaway',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DemoGradientRoute = DemoGradientRouteImport.update({
+  id: '/demo/gradient',
+  path: '/demo/gradient',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DemoGriflanRoute = DemoGriflanRouteImport.update({
+  id: '/demo/griflan',
+  path: '/demo/griflan',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DemoNotebookRoute = DemoNotebookRouteImport.update({
+  id: '/demo/notebook',
+  path: '/demo/notebook',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DemoOsRoute = DemoOsRouteImport.update({
+  id: '/demo/os',
+  path: '/demo/os',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DemoOsGennedRoute = DemoOsGennedRouteImport.update({
+  id: '/demo/os-genned',
+  path: '/demo/os-genned',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DemoPomodoroRoute = DemoPomodoroRouteImport.update({
+  id: '/demo/pomodoro',
+  path: '/demo/pomodoro',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DemoTanstackQueryRoute = DemoTanstackQueryRouteImport.update({
+  id: '/demo/tanstack-query',
+  path: '/demo/tanstack-query',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DemoTimeSlidersRoute = DemoTimeSlidersRouteImport.update({
+  id: '/demo/time-sliders',
+  path: '/demo/time-sliders',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DemoTotpRoute = DemoTotpRouteImport.update({
+  id: '/demo/totp',
+  path: '/demo/totp',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DemoWebcamRoute = DemoWebcamRouteImport.update({
+  id: '/demo/webcam',
+  path: '/demo/webcam',
   getParentRoute: () => rootRouteImport,
 } as any)
 const DemoApiNamesRoute = DemoApiNamesRouteImport.update({
@@ -134,14 +119,29 @@ const DemoApiNamesRoute = DemoApiNamesRouteImport.update({
   path: '/demo/api/names',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DemoApiTqTodosRoute = DemoApiTqTodosRouteImport.update({
+  id: '/demo/api/tq-todos',
+  path: '/demo/api/tq-todos',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DemoStartApiRequestRoute = DemoStartApiRequestRouteImport.update({
+  id: '/demo/start/api-request',
+  path: '/demo/start/api-request',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DemoStartServerFuncsRoute = DemoStartServerFuncsRouteImport.update({
+  id: '/demo/start/server-funcs',
+  path: '/demo/start/server-funcs',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const DemoStartSsrIndexRoute = DemoStartSsrIndexRouteImport.update({
   id: '/demo/start/ssr/',
   path: '/demo/start/ssr/',
   getParentRoute: () => rootRouteImport,
 } as any)
-const DemoStartSsrSpaModeRoute = DemoStartSsrSpaModeRouteImport.update({
-  id: '/demo/start/ssr/spa-mode',
-  path: '/demo/start/ssr/spa-mode',
+const DemoStartSsrDataOnlyRoute = DemoStartSsrDataOnlyRouteImport.update({
+  id: '/demo/start/ssr/data-only',
+  path: '/demo/start/ssr/data-only',
   getParentRoute: () => rootRouteImport,
 } as any)
 const DemoStartSsrFullSsrRoute = DemoStartSsrFullSsrRouteImport.update({
@@ -149,9 +149,9 @@ const DemoStartSsrFullSsrRoute = DemoStartSsrFullSsrRouteImport.update({
   path: '/demo/start/ssr/full-ssr',
   getParentRoute: () => rootRouteImport,
 } as any)
-const DemoStartSsrDataOnlyRoute = DemoStartSsrDataOnlyRouteImport.update({
-  id: '/demo/start/ssr/data-only',
-  path: '/demo/start/ssr/data-only',
+const DemoStartSsrSpaModeRoute = DemoStartSsrSpaModeRouteImport.update({
+  id: '/demo/start/ssr/spa-mode',
+  path: '/demo/start/ssr/spa-mode',
   getParentRoute: () => rootRouteImport,
 } as any)
 
@@ -351,95 +351,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/demo/webcam': {
-      id: '/demo/webcam'
-      path: '/demo/webcam'
-      fullPath: '/demo/webcam'
-      preLoaderRoute: typeof DemoWebcamRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/demo/totp': {
-      id: '/demo/totp'
-      path: '/demo/totp'
-      fullPath: '/demo/totp'
-      preLoaderRoute: typeof DemoTotpRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/demo/time-sliders': {
-      id: '/demo/time-sliders'
-      path: '/demo/time-sliders'
-      fullPath: '/demo/time-sliders'
-      preLoaderRoute: typeof DemoTimeSlidersRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/demo/tanstack-query': {
-      id: '/demo/tanstack-query'
-      path: '/demo/tanstack-query'
-      fullPath: '/demo/tanstack-query'
-      preLoaderRoute: typeof DemoTanstackQueryRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/demo/pomodoro': {
-      id: '/demo/pomodoro'
-      path: '/demo/pomodoro'
-      fullPath: '/demo/pomodoro'
-      preLoaderRoute: typeof DemoPomodoroRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/demo/os-genned': {
-      id: '/demo/os-genned'
-      path: '/demo/os-genned'
-      fullPath: '/demo/os-genned'
-      preLoaderRoute: typeof DemoOsGennedRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/demo/os': {
-      id: '/demo/os'
-      path: '/demo/os'
-      fullPath: '/demo/os'
-      preLoaderRoute: typeof DemoOsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/demo/notebook': {
-      id: '/demo/notebook'
-      path: '/demo/notebook'
-      fullPath: '/demo/notebook'
-      preLoaderRoute: typeof DemoNotebookRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/demo/griflan': {
-      id: '/demo/griflan'
-      path: '/demo/griflan'
-      fullPath: '/demo/griflan'
-      preLoaderRoute: typeof DemoGriflanRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/demo/gradient': {
-      id: '/demo/gradient'
-      path: '/demo/gradient'
-      fullPath: '/demo/gradient'
-      preLoaderRoute: typeof DemoGradientRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/demo/giveaway': {
-      id: '/demo/giveaway'
-      path: '/demo/giveaway'
-      fullPath: '/demo/giveaway'
-      preLoaderRoute: typeof DemoGiveawayRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/demo/eyes': {
-      id: '/demo/eyes'
-      path: '/demo/eyes'
-      fullPath: '/demo/eyes'
-      preLoaderRoute: typeof DemoEyesRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/demo/cubes': {
-      id: '/demo/cubes'
-      path: '/demo/cubes'
-      fullPath: '/demo/cubes'
-      preLoaderRoute: typeof DemoCubesRouteImport
+    '/demo/clipboard': {
+      id: '/demo/clipboard'
+      path: '/demo/clipboard'
+      fullPath: '/demo/clipboard'
+      preLoaderRoute: typeof DemoClipboardRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/demo/convex': {
@@ -449,32 +365,95 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DemoConvexRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/demo/clipboard': {
-      id: '/demo/clipboard'
-      path: '/demo/clipboard'
-      fullPath: '/demo/clipboard'
-      preLoaderRoute: typeof DemoClipboardRouteImport
+    '/demo/cubes': {
+      id: '/demo/cubes'
+      path: '/demo/cubes'
+      fullPath: '/demo/cubes'
+      preLoaderRoute: typeof DemoCubesRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/demo/start/server-funcs': {
-      id: '/demo/start/server-funcs'
-      path: '/demo/start/server-funcs'
-      fullPath: '/demo/start/server-funcs'
-      preLoaderRoute: typeof DemoStartServerFuncsRouteImport
+    '/demo/eyes': {
+      id: '/demo/eyes'
+      path: '/demo/eyes'
+      fullPath: '/demo/eyes'
+      preLoaderRoute: typeof DemoEyesRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/demo/start/api-request': {
-      id: '/demo/start/api-request'
-      path: '/demo/start/api-request'
-      fullPath: '/demo/start/api-request'
-      preLoaderRoute: typeof DemoStartApiRequestRouteImport
+    '/demo/giveaway': {
+      id: '/demo/giveaway'
+      path: '/demo/giveaway'
+      fullPath: '/demo/giveaway'
+      preLoaderRoute: typeof DemoGiveawayRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/demo/api/tq-todos': {
-      id: '/demo/api/tq-todos'
-      path: '/demo/api/tq-todos'
-      fullPath: '/demo/api/tq-todos'
-      preLoaderRoute: typeof DemoApiTqTodosRouteImport
+    '/demo/gradient': {
+      id: '/demo/gradient'
+      path: '/demo/gradient'
+      fullPath: '/demo/gradient'
+      preLoaderRoute: typeof DemoGradientRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/demo/griflan': {
+      id: '/demo/griflan'
+      path: '/demo/griflan'
+      fullPath: '/demo/griflan'
+      preLoaderRoute: typeof DemoGriflanRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/demo/notebook': {
+      id: '/demo/notebook'
+      path: '/demo/notebook'
+      fullPath: '/demo/notebook'
+      preLoaderRoute: typeof DemoNotebookRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/demo/os': {
+      id: '/demo/os'
+      path: '/demo/os'
+      fullPath: '/demo/os'
+      preLoaderRoute: typeof DemoOsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/demo/os-genned': {
+      id: '/demo/os-genned'
+      path: '/demo/os-genned'
+      fullPath: '/demo/os-genned'
+      preLoaderRoute: typeof DemoOsGennedRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/demo/pomodoro': {
+      id: '/demo/pomodoro'
+      path: '/demo/pomodoro'
+      fullPath: '/demo/pomodoro'
+      preLoaderRoute: typeof DemoPomodoroRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/demo/tanstack-query': {
+      id: '/demo/tanstack-query'
+      path: '/demo/tanstack-query'
+      fullPath: '/demo/tanstack-query'
+      preLoaderRoute: typeof DemoTanstackQueryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/demo/time-sliders': {
+      id: '/demo/time-sliders'
+      path: '/demo/time-sliders'
+      fullPath: '/demo/time-sliders'
+      preLoaderRoute: typeof DemoTimeSlidersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/demo/totp': {
+      id: '/demo/totp'
+      path: '/demo/totp'
+      fullPath: '/demo/totp'
+      preLoaderRoute: typeof DemoTotpRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/demo/webcam': {
+      id: '/demo/webcam'
+      path: '/demo/webcam'
+      fullPath: '/demo/webcam'
+      preLoaderRoute: typeof DemoWebcamRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/demo/api/names': {
@@ -484,6 +463,27 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DemoApiNamesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/demo/api/tq-todos': {
+      id: '/demo/api/tq-todos'
+      path: '/demo/api/tq-todos'
+      fullPath: '/demo/api/tq-todos'
+      preLoaderRoute: typeof DemoApiTqTodosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/demo/start/api-request': {
+      id: '/demo/start/api-request'
+      path: '/demo/start/api-request'
+      fullPath: '/demo/start/api-request'
+      preLoaderRoute: typeof DemoStartApiRequestRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/demo/start/server-funcs': {
+      id: '/demo/start/server-funcs'
+      path: '/demo/start/server-funcs'
+      fullPath: '/demo/start/server-funcs'
+      preLoaderRoute: typeof DemoStartServerFuncsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/demo/start/ssr/': {
       id: '/demo/start/ssr/'
       path: '/demo/start/ssr'
@@ -491,11 +491,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DemoStartSsrIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/demo/start/ssr/spa-mode': {
-      id: '/demo/start/ssr/spa-mode'
-      path: '/demo/start/ssr/spa-mode'
-      fullPath: '/demo/start/ssr/spa-mode'
-      preLoaderRoute: typeof DemoStartSsrSpaModeRouteImport
+    '/demo/start/ssr/data-only': {
+      id: '/demo/start/ssr/data-only'
+      path: '/demo/start/ssr/data-only'
+      fullPath: '/demo/start/ssr/data-only'
+      preLoaderRoute: typeof DemoStartSsrDataOnlyRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/demo/start/ssr/full-ssr': {
@@ -505,11 +505,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DemoStartSsrFullSsrRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/demo/start/ssr/data-only': {
-      id: '/demo/start/ssr/data-only'
-      path: '/demo/start/ssr/data-only'
-      fullPath: '/demo/start/ssr/data-only'
-      preLoaderRoute: typeof DemoStartSsrDataOnlyRouteImport
+    '/demo/start/ssr/spa-mode': {
+      id: '/demo/start/ssr/spa-mode'
+      path: '/demo/start/ssr/spa-mode'
+      fullPath: '/demo/start/ssr/spa-mode'
+      preLoaderRoute: typeof DemoStartSsrSpaModeRouteImport
       parentRoute: typeof rootRouteImport
     }
   }
