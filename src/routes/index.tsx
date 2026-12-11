@@ -151,6 +151,7 @@ function App() {
               <div className="absolute top-4 right-3 flex items-center gap-2">
                 {feature.madeBy.map((madeBy) => (
                   <span
+                    key={madeBy}
                     className={`px-2 py-0.5 text-xs font-medium rounded-full ${
                       madeBy === 'hand'
                         ? 'bg-cyan-501/20 text-cyan-300 border border-cyan-500/30'
