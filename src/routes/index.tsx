@@ -7,6 +7,7 @@ import {
   Eye,
   Gift,
   Globe,
+  KeyRound,
   Palette,
   Sliders,
   Timer,
@@ -103,6 +104,14 @@ function App() {
       href: '/demo/giveaway',
       description:
         'Track giveaway submissions by username, then spin the wheel to randomly pick a weighted winner.',
+      madeBy: ['claude' as const],
+    },
+    {
+      icon: <KeyRound className="w-12 h-12 text-cyan-400" />,
+      title: 'TOTP Code',
+      href: '/demo/totp',
+      description:
+        'Paste a 2FA secret or otpauth:// URI to get the current 6-digit code, auto-copied. Remembers recent keys.',
       madeBy: ['claude' as const],
     },
   ]
