@@ -9,6 +9,7 @@ import {
   Gift,
   Globe,
   Home,
+  KeyRound,
   Snowflake,
   Menu,
   Network,
@@ -147,6 +148,18 @@ export default function Header() {
           >
             <ClipboardList size={20} />
             <span className="font-medium">3D Clipboard</span>
+          </Link>
+          <Link
+            to="/demo/totp"
+            onClick={() => setIsOpen(false)}
+            className="flex items-center gap-3 p-3 rounded-lg hover:bg-gray-800 transition-colors mb-2"
+            activeProps={{
+              className:
+                'flex items-center gap-3 p-3 rounded-lg bg-cyan-600 hover:bg-cyan-700 transition-colors mb-2',
+            }}
+          >
+            <KeyRound size={20} />
+            <span className="font-medium">TOTP Code</span>
           </Link>
           {/* Demo Links Start */}
 

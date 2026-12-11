@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as DemoWebcamRouteImport } from './routes/demo/webcam'
+import { Route as DemoTotpRouteImport } from './routes/demo/totp'
 import { Route as DemoTimeSlidersRouteImport } from './routes/demo/time-sliders'
 import { Route as DemoTanstackQueryRouteImport } from './routes/demo/tanstack-query'
 import { Route as DemoPomodoroRouteImport } from './routes/demo/pomodoro'
@@ -41,6 +42,11 @@ const IndexRoute = IndexRouteImport.update({
 const DemoWebcamRoute = DemoWebcamRouteImport.update({
   id: '/demo/webcam',
   path: '/demo/webcam',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DemoTotpRoute = DemoTotpRouteImport.update({
+  id: '/demo/totp',
+  path: '/demo/totp',
   getParentRoute: () => rootRouteImport,
 } as any)
 const DemoTimeSlidersRoute = DemoTimeSlidersRouteImport.update({
@@ -164,6 +170,7 @@ export interface FileRoutesByFullPath {
   '/demo/pomodoro': typeof DemoPomodoroRoute
   '/demo/tanstack-query': typeof DemoTanstackQueryRoute
   '/demo/time-sliders': typeof DemoTimeSlidersRoute
+  '/demo/totp': typeof DemoTotpRoute
   '/demo/webcam': typeof DemoWebcamRoute
   '/demo/api/names': typeof DemoApiNamesRoute
   '/demo/api/tq-todos': typeof DemoApiTqTodosRoute
@@ -189,6 +196,7 @@ export interface FileRoutesByTo {
   '/demo/pomodoro': typeof DemoPomodoroRoute
   '/demo/tanstack-query': typeof DemoTanstackQueryRoute
   '/demo/time-sliders': typeof DemoTimeSlidersRoute
+  '/demo/totp': typeof DemoTotpRoute
   '/demo/webcam': typeof DemoWebcamRoute
   '/demo/api/names': typeof DemoApiNamesRoute
   '/demo/api/tq-todos': typeof DemoApiTqTodosRoute
@@ -215,6 +223,7 @@ export interface FileRoutesById {
   '/demo/pomodoro': typeof DemoPomodoroRoute
   '/demo/tanstack-query': typeof DemoTanstackQueryRoute
   '/demo/time-sliders': typeof DemoTimeSlidersRoute
+  '/demo/totp': typeof DemoTotpRoute
   '/demo/webcam': typeof DemoWebcamRoute
   '/demo/api/names': typeof DemoApiNamesRoute
   '/demo/api/tq-todos': typeof DemoApiTqTodosRoute
@@ -242,6 +251,7 @@ export interface FileRouteTypes {
     | '/demo/pomodoro'
     | '/demo/tanstack-query'
     | '/demo/time-sliders'
+    | '/demo/totp'
     | '/demo/webcam'
     | '/demo/api/names'
     | '/demo/api/tq-todos'
@@ -267,6 +277,7 @@ export interface FileRouteTypes {
     | '/demo/pomodoro'
     | '/demo/tanstack-query'
     | '/demo/time-sliders'
+    | '/demo/totp'
     | '/demo/webcam'
     | '/demo/api/names'
     | '/demo/api/tq-todos'
@@ -292,6 +303,7 @@ export interface FileRouteTypes {
     | '/demo/pomodoro'
     | '/demo/tanstack-query'
     | '/demo/time-sliders'
+    | '/demo/totp'
     | '/demo/webcam'
     | '/demo/api/names'
     | '/demo/api/tq-todos'
@@ -318,6 +330,7 @@ export interface RootRouteChildren {
   DemoPomodoroRoute: typeof DemoPomodoroRoute
   DemoTanstackQueryRoute: typeof DemoTanstackQueryRoute
   DemoTimeSlidersRoute: typeof DemoTimeSlidersRoute
+  DemoTotpRoute: typeof DemoTotpRoute
   DemoWebcamRoute: typeof DemoWebcamRoute
   DemoApiNamesRoute: typeof DemoApiNamesRoute
   DemoApiTqTodosRoute: typeof DemoApiTqTodosRoute
@@ -343,6 +356,13 @@ declare module '@tanstack/react-router' {
       path: '/demo/webcam'
       fullPath: '/demo/webcam'
       preLoaderRoute: typeof DemoWebcamRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/demo/totp': {
+      id: '/demo/totp'
+      path: '/demo/totp'
+      fullPath: '/demo/totp'
+      preLoaderRoute: typeof DemoTotpRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/demo/time-sliders': {
@@ -510,6 +530,7 @@ const rootRouteChildren: RootRouteChildren = {
   DemoPomodoroRoute: DemoPomodoroRoute,
   DemoTanstackQueryRoute: DemoTanstackQueryRoute,
   DemoTimeSlidersRoute: DemoTimeSlidersRoute,
+  DemoTotpRoute: DemoTotpRoute,
   DemoWebcamRoute: DemoWebcamRoute,
   DemoApiNamesRoute: DemoApiNamesRoute,
   DemoApiTqTodosRoute: DemoApiTqTodosRoute,
